@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://lironbarda17-max.github.io/lbmarlow-books/sitemap.xml
